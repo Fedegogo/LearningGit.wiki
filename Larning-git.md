@@ -72,9 +72,9 @@ Para viajar entre commits y ramas:
 
 Cambiar al último commit o a la rama master:
 
-`git checkout maste`
+`git checkout master`
 
-**_Elinimar commits_**
+**_Elimimar commits_**
 
 ```
 git reset --soft <commit> No toca el working area, es decir no queremos el commit pero si el cambio.
