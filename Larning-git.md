@@ -54,7 +54,7 @@ Para unstage
 
 `git rm --cached <file>`
 
-Guardar los cambios.
+Guardar los cambios, es hacer un commit.
 
 `git commit -m "My first commit"`
 
@@ -68,7 +68,7 @@ Lista de información sobre los commits
 
 Para viajar entre commits y ramas:
 
-`git checkout`
+`git checkout <commit>`
 
 Cambiar al último commit o a la rama master:
 
@@ -86,4 +86,30 @@ git reset --hard <commit> Borra todo lo que está en el commit
 --hard, borra el commit y el cambio. Si tenemos 3 versions, y voy a la versión 1 con _git reset --hard_, se borra la versión 2 y 3.
 
 --mixed, los cambios quedan listos para hacer add o para descartar los cambios.
+
+## 2.2 Branch and merge
+
+Para crear una rama, estar en la rama de la cual se va a crear.
+
+`git branch <name branch>`
+
+Para cambiar de rama:
+
+`git checkout <branch>`
+
+La forma de crear una rama y quedar en la rama:
+
+`git checkout -b <name branch>`
+
+Para hacer una fusión con otra rama. Se debe estar posicionado en la rama que va a recibir los cambios de otra rama.
+
+`git merge <branch>`
+
+Para borrar una rama:
+
+`git branch -d <branch>`
+`git branch -D <branch>`
+
+
+
 
