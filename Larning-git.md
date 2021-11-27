@@ -89,6 +89,8 @@ git reset --hard <commit> Borra todo lo que está en el commit
 
 ## 2.2 Branch and merge
 
+> UNA RAMA EN GIT, ES UNA COPIA DE OTRA RAMA, DONDE SE PUEDE PROBAR, AREGLAR ERRORES, PARA LUEGO AÑADIR ESOS CAMBIOS A LA RAMA PRINCIPAL.
+
 Para crear una rama, estar en la rama de la cual se va a crear.
 
 `git branch <name branch>`
