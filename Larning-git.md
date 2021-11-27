@@ -127,7 +127,7 @@ Listar la conexión remota:
 
 `git remote -v`
 
-Eviar los cambios del repositorio local al repositorio remoto:
+Enviar los cambios del repositorio local al repositorio remoto:
 
 `git push origin <branch>`
 
