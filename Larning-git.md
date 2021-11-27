@@ -113,5 +113,23 @@ Para borrar una rama:
 `git branch -D <branch>`
 
 
+## 2.3 repositorio remoto: git hub
+
+Para vincular el proyecto local con el proyecto remoto:
+
+`git remote add origin <link remote repository>`
+
+Para quitar la conexión remota:
+
+`git remote remove origin`
+
+Listar la conexión remota:
+
+`git remote -v`
+
+Eviar los cambios del repositorio local al repositorio remoto:
+
+`git push origin <branch>`
+
 
 
