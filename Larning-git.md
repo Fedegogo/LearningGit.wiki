@@ -131,5 +131,62 @@ Enviar los cambios del repositorio local al repositorio remoto:
 
 `git push origin <branch>`
 
+# 3. Commits
+
+## 3.1 Hacer un commit
+
+`git commit -m "mensaje del commit"`
+
+## 3.2 Renombrar un commit, creandolo de nuevo.
+
+`git commit --amend -m "nuevo mensaje"`
+
+# 4. Push
+
+## 4.1 Enviar commits al repositorio remoto (push)
+
+`git push origin <branch>`
+
+## 4.2 Forzar un push
+
+Si el commit no tiene cambios, git no lo reconoce como un cambio, pero se renombró el commit, por tanto se forza con -f.
+
+`git push origin master -f`
+
+# 5. Pull
+
+# 6. Tags
+
+Usadas para describir las versiones de un proyecto.
+
+## 6.1 Tag anotadas
+
+Tiene más información
+
+`git tag -a v0.6 -m "version 0.6"`
+
+### 6.1.1 Tag a un version de commit en específico
+
+`git tag -a v0.1 -m "version 0.1 <Sha commit>`
+
+
+## 6.2 Tag ligeras
+
+Tienen poca información.
+
+## 6.3 push a un tag
+
+Indicar el tag
+
+`git push origin v0.6`
+
+Dónde v0.6 fue un tag creado para el último commit.
+
+Para subir todos los tags
+`git push origin --tags`
+
+
+
+
 
 
