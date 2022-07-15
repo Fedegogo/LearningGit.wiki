@@ -131,7 +131,7 @@ Enviar los cambios del repositorio local al repositorio remoto:
 
 `git push origin <branch>`
 
-##2.4 save credencial git on local
+## 2.4 save credencial git on local
 `git config --global credential.helper store`
 
 # 3. Commits
